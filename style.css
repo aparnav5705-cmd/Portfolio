@@ -188,3 +188,14 @@ textarea{min-height:8rem;resize:vertical}
  html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}
  .reveal{opacity:1;transform:none}#glow,#bg{display:none}#loader{display:none}
 }
+
+/* portfolio update: highlight phrase, about text, soft skills */
+.hero p.motto{font:500 1.05rem/1.5 var(--display);border-left:3px solid var(--purple);padding-left:.9rem;margin:0}
+.intro p:last-child{margin:0}
+.soft{margin-top:1.2rem;padding:1.6rem}
+.soft h3{font-size:1.2rem;margin-bottom:.9rem}
+
+/* Featured project cards */
+.proj article.featured-project{background:linear-gradient(135deg,rgba(139,92,246,.14),rgba(34,211,238,.06));border:1px solid rgba(167,139,250,.22)}
+.proj article.featured-project h3{font-size:1.65rem}
+.proj article.featured-project .row{display:flex;flex-wrap:wrap;gap:.7rem}
